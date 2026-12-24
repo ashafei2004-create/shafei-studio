@@ -1,0 +1,9 @@
+{
+  "name": "shafei-studio",
+  "version": "0.1.0",
+  "description": "هوية العميل، سكربتات الريلز، الكاروسيل، ردود البيع، وعروض العمل الحر بالعربي",
+  "author": {
+    "name": "Ahmed Al-Shafei"
+  },
+  "license": "MIT"
+}

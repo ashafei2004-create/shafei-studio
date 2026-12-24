@@ -1,0 +1,14 @@
+{
+  "name": "shafei-studio",
+  "description": "أدوات Claude عربية للمسوّقين والفريلانسرز",
+  "owner": {
+    "name": "Ahmed Al-Shafei"
+  },
+  "plugins": [
+    {
+      "name": "shafei-studio",
+      "source": "./plugins/shafei-studio",
+      "description": "هوية العميل، سكربتات الريلز، الكاروسيل، ردود البيع، وعروض العمل الحر بالعربي"
+    }
+  ]
+}
